@@ -28,3 +28,12 @@ After discussion with team members we laid down some more strict rules regarding
 - Increase the priority in reviewing pull requests, rather than just developing code
 - Notify team members in the main communication channel whenever a pull request is uploaded
 
+### 8th October 2026: Feature branch commit messages was formatted incorrectly 
+**What happened:** When writing commit messages for [#177](https://github.com/310-Team6-roulette/untitled-roulette-game/pull/177) the standard commit messages strucutre was not followed. 
+
+**Why:** There was a brief gap in work due to workflow changes, which caused the team member to forget standard workflow practices. 
+
+**Impact:** The impact was negligible, only a slight deviation in protocol that was quickly fixed. 
+
+**Corrective actions:**
+- Reminded team members of the correct workflow practices when writing commit messages
