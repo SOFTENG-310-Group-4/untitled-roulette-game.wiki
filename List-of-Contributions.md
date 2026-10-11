@@ -66,9 +66,16 @@
 * Documentation: Added feature request and bug report templates.
 * Code Review: Reviewed pull requests and provided feedback.
 
-# A2 Release
+# A2 Release (v2.0.0)
 ### Bryan Quach (SimonB-Engineer)
-* 
+* A2 Refactor: Replaced the string-based values used for the game's lifecycle events with an `EffectType` enum to improve the code's maintainability.
+* SonarCloud Integration: Added SonarCloud automatic analysis to the new main repository.
+* Main Menu Interface: Created the image for the main menu background and also implemented the button rendering, alongside some interactive states such as hovering, clicking, etc.
+* High Score Tracker: Made the game able to track and record a device's high score based on Act and Round reached. Displayed in the main menu.
+* In-Game Tutorial: Added an page-based tutorial that covers the game's basic outline and mechanics (e.g., progression, charms, how to bet)
+* Refined Quota System: Changed the original fixed-value quota calculator to an algorithm-based one that supports infinite rounds.
+* Documentation: ...
+* Code Review: Reviewed various pull requests and provided feedback.
 
 ### Takahiro Kanaizumi (Takahiro-uni)
 *
