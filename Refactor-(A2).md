@@ -30,4 +30,15 @@ These changes also improve code documentation, navigation, and refactoring. Whil
 
 
 ## Future Changes
-TBD
+This refactor takes into account possible changes as additional game content is developed. Newly created cards, charms, or bosses may introduce effects that need to be triggered at points in the game lifecycle that have not been defined yet. For example, an event that occurs immediately before a round ends could be added explicitly:
+```
+public enum EffectType {
+    ROUND_START,
+    BEFORE_SPIN,
+    AFTER_SPIN,
+    BEFORE_ROUND_END, // New event
+    ROUND_END,
+    CHARM_CONSUMED,    
+}
+```
+Because the different effect types are defined in a central location, they are easier to discover, reuse and maintain, since new developers can refer to these existing events, rather than jumping around the codebase for disorganised arbitary strings. Additionally, it reduces the risk of duplication and incorrect naming when developing new content. As the gameplay requirements evolve, the central `EffectType` enum can be used to effectively handle existing or new event types.
