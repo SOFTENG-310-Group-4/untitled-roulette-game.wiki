@@ -73,7 +73,8 @@ After discussion with team members we laid down some more strict rules regarding
 
 **Why:** There was a brief gap in work due to workflow changes, which caused the team member to forget standard workflow practices. 
 
-**Impact:** The impact was negligible, only a slight deviation in protocol that was quickly fixed. Future commit messages followed standard conventions set in [CONTRIBUTING.md](https://github.com/SOFTENG-310-Group-4/untitled-roulette-game/blob/dev/CONTRIBUTING.md)
+**Impact:** The impact was negligible, only a slight deviation in protocol that was quickly fixed. Future commit messages followed standard conventions set in [CONTRIBUTING.md](https://github.com/SOFTENG-310-Group-4/untitled-roulette-game/blob/dev/CONTRIBUTING.md).
 
 **Corrective actions:**
 - Reminded team members of the correct workflow practices when writing commit messages.
+- Reiterated commit naming conventions in private channels.
