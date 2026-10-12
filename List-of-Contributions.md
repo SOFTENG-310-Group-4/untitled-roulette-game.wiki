@@ -79,7 +79,14 @@
 * Code Review: Reviewed various pull requests and provided feedback.
 
 ### Takahiro Kanaizumi (Takahiro-uni)
-*
+* Documentation: Added MIT license to the project.
+* Documentation: Updated the README for the project to include more detailed installation instructions, project details and fixed a broken link.
+* Added the Taxman boss to the game, which takes a set amount of your chips after each spin. 
+* Test coverage for the Taxman boss.
+* Victory screen implementation for when the player beats Act 3 Round 5, giving them a choice to progress to endless mode, start a new game or go back to the main menu.
+* Reviewed pull requests, providing feedback, bug testing, and playtesting. 
+
+
 
 ### Mansher Bhullar (MansherB)
 *
