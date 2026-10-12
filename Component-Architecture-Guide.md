@@ -47,7 +47,7 @@ Files in `io.wasabi.urg.elements.betting`:
 
 ### 1. Procedural, regenerate-from-scratch layout
 
-The table is never incrementally patched. Any time the tile list changes (a roguelike card adds/removes/duplicates a pocket), `BettingTable.rebuildLayout()` calls `TableLayoutGenerator.generate()` again and throws away the old `BettingTableLayout`, producing a brand new one. `TableLayoutGenerator` is pure data-in/data-out — no rendering calls — so it's fully testable without a graphics context (in principle; there's currently no test suite in this repo).
+The table is never incrementally patched. Any time the tile list changes (a roguelike card adds/removes/duplicates a pocket), `BettingTable.rebuildLayout()` calls `TableLayoutGenerator.generate()` again and throws away the old `BettingTableLayout`, producing a brand new one. `TableLayoutGenerator` is pure data-in/data-out — no rendering calls — so it's fully testable without a graphics context.
 
 The grid is horizontal, like a real table: `TableLayoutConfig.ROWS` is fixed at 3, and columns grow sideways as pockets are added. Numbers fill bottom-to-top within a column, then move to the next column right (matching a real table's 1,2,3 / 4,5,6 layout).
 
