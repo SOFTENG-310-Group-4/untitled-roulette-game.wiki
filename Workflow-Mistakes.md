@@ -68,12 +68,12 @@ After discussion with team members we laid down some more strict rules regarding
 
 ---
 
-### 8th October 2026: Feature branch commit messages was formatted incorrectly 
-**What happened:** When writing commit messages for [#177](https://github.com/310-Team6-roulette/untitled-roulette-game/pull/177) the standard commit messages strucutre was not followed. 
+### 8th & 13th October 2026: Feature branch commit messages was formatted incorrectly 
+**What happened:** When writing commit messages for [#177](https://github.com/310-Team6-roulette/untitled-roulette-game/pull/177) and [#187](https://github.com/310-Team6-roulette/untitled-roulette-game/pull/187) the standard commit messages structure was not followed. 
 
 **Why:** There was a brief gap in work due to workflow changes, which caused the team member to forget standard workflow practices. 
 
-**Impact:** The impact was negligible, only a slight deviation in protocol that was quickly fixed. 
+**Impact:** The impact was negligible, only a slight deviation in protocol that was quickly fixed. Future commit messages followed standard conventions set in [CONTRIBUTING.md](https://github.com/SOFTENG-310-Group-4/untitled-roulette-game/blob/dev/CONTRIBUTING.md)
 
 **Corrective actions:**
-- Reminded team members of the correct workflow practices when writing commit messages
+- Reminded team members of the correct workflow practices when writing commit messages.
