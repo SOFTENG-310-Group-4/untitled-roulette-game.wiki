@@ -79,6 +79,24 @@ public static final int MIN_CHIP_BET = 1;
 io.wasabi.urg.elements.card
 ```
 
+### Branch naming scheme
+
+Start with the issue label, then the title, separated by hyphens:
+
+```
+<label>/<short-description>
+```
+
+| Prefix | Used for |
+|---|---|
+| `feature/` | New features or functionalities |
+| `bugfix/` | Fixing bugs in the code |
+| `hotfix/` | Urgent patches, usually applied to production |
+| `design/` | User interface or user experience updates |
+| `refactor/` | Improving code structure without changing functionality |
+| `test/` | Writing or improving automated tests |
+| `doc/` | Documentation updates |
+
 ---
 
 ## Comments and Documentation
