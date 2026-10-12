@@ -67,6 +67,7 @@ Clean build outputs:
 ```bash
 ./gradlew clean
 ```
+**Note:** `core` is the module containing the main game logic (and the tests). If any of these commands fail, run them against it by adding the `:core:` prefix, e.g. `./gradlew :core:test`.
 
 ---
 
