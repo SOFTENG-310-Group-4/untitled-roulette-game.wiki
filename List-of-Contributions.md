@@ -90,4 +90,10 @@
 *
 
 ### Wayne Tian (WayneTian0929)
-*
+* Implemented the Paper Charm mechanic that converts a tile into a paper tile that grants an additional 100 chips and breaks when scored.
+* Implemented the Sledgehammer Charm mechanic that permanently destroys a tile on the wheel.
+* Added test coverage for the new charm systems.
+* Refactored code to reduce duplication and improved maintainability.
+* Fixed UI polish issues and bugs such as tooltip sizing and duplicate showings.
+* Updated tile number styling for improved readability on numbers.
+* Provided constructive feedback and reviews over pull requests.
