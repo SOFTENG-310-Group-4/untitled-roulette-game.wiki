@@ -79,23 +79,22 @@ public static final int MIN_CHIP_BET = 1;
 io.wasabi.urg.elements.card
 ```
 
-### Branch naming scheme
+### Our branch naming conventions
 
-Start with the issue label, then the title, separated by hyphens:
+Start with the category prefix, then your GitHub username, then a short description separated by hyphens: `<prefix>/<username>/<short-description>`.
 
-```
-<label>/<short-description>
-```
+- `feat/`: new features or functionality
+- `fix/`: bug fixes
+- `refactor/`: improving code structure without changing behaviour
+- `test/`: writing or improving automated tests
+- `docs/`: documentation updates
+- `chore/`: maintenance and tooling
 
-| Prefix | Used for |
-|---|---|
-| `feature/` | New features or functionalities |
-| `bugfix/` | Fixing bugs in the code |
-| `hotfix/` | Urgent patches, usually applied to production |
-| `design/` | User interface or user experience updates |
-| `refactor/` | Improving code structure without changing functionality |
-| `test/` | Writing or improving automated tests |
-| `doc/` | Documentation updates |
+Example: `feat/SimonB-Engineer/infinite-quota`
+
+Commit messages should also include the relevant prefix with a short description (`prefix: short-description`).
+
+Example: `feat: created the base layout for the tutorial menu`
 
 ---
 
