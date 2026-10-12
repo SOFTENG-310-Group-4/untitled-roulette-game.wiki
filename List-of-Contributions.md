@@ -96,8 +96,8 @@
 * Code Review: Reviewed pull requests and provided feedback.
 
 ### Jeffrey Song (JeefJerky)
-* Implemented Gambler's Charm that converts a tile into an evil tile which steals half of saved money when landed on but otherwise gives global payout bonuses 
-* Implemented The House Boss that acts as the final boss for Act 3 before endless mode.
+* Implemented Gambler's Charm that converts a tile into an evil tile which takes 50% of saved money when landed on but otherwise gives a 25% global payout bonus
+* Implemented The House Boss with various abilities and debuffs that acts as the final boss for Act 3 before endless mode.
 * Incorporated endless boss and set 1-3 act boss stages.
 * Bug fix for Golden Ticket Card textures.
 * Performed various pull requests and reviews.
