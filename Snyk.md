@@ -10,7 +10,7 @@ This was tested before our final release.
 # A2 (v2.0.0)
 The current central repository for URG is different from A1, as the previous repository was under a personal account from the previous team. As of 12th October 2026, Snyk has been re-added with the current repository and found no vulnerabilities in the project.
 
-<img width="1200" height="310" alt="image" src="https://github.com/user-attachments/assets/fa9fc483-41c9-41e6-8663-a8e5373774ce" />
+<img width="1200" height="290" alt="image" src="https://github.com/user-attachments/assets/fa9fc483-41c9-41e6-8663-a8e5373774ce" />
 
 Snyk's automatic pull request feature has been enabled, so future vulnerabilities which are introduced will automatically be fixed by Snyk, provided that an automatic fix is available.
 
