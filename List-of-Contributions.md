@@ -89,7 +89,11 @@
 
 
 ### Mansher Bhullar (MansherB)
-*
+* Defeat Screen Revamp: Replaced the placeholder defeat screen with a panel in the game's art style that shows why the run ended, along with the quota, chips, spins left, and the act/round reached. Added a "Play Again" button that starts a fresh run and a "Main Menu" button that resets the run and returns to the main menu.
+* Overweight Sticker Card: Implemented the Overweight Sticker card, which doubles the ball's weight when equipped, making it lose speed faster and drop onto the wheel sooner.
+* Added a helper class that separates the ball weight maths from the physics so it can be unit tested on its own, alongside test files.
+* Documentation: Updated the wiki's workflow page, including the branch naming convention the team follows.
+* Code Review: Reviewed pull requests and provided feedback.
 
 ### Jeffrey Song (JeefJerky)
 *
