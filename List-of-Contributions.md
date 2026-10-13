@@ -104,7 +104,11 @@
 * Performed various pull requests and reviews.
 
 ### Tevita 'Akau'ola (taka052)
-*
+* Implemented the Icy Charm that reduces the friction done to the ball when spinning.
+* Implemented the Overstock Charm that increases the amount of card and charm offers given in the next shop.
+* Added test coverage for the additional charms.
+* Improvement of maintainability through the refactoring.
+* Given feedback, and or approved of pull requests.
 
 ### Wayne Tian (WayneTian0929)
 * Implemented the Paper Charm mechanic that converts a tile into a paper tile that grants an additional 100 chips and breaks when scored.
